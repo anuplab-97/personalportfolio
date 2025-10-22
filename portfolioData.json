@@ -8,6 +8,29 @@
         "linkedIn":"https://www.linkedin.com/in/anuplabchatterjee/",
         "x_handle":"https://x.com/Anuplab097",
         "github":"https://github.com/anuplab-97"
+    },
+    "about":
+    {
+        "intro":"QA automation engineer or SDET always focusing on problem solving. Never limited myself with my own domain knowledge but rather always believed on learn, un-learn and re-learn principles. I have always believed on building team confidence and address situations promptly from my end with accountability. I have tested the applications from every possible angle namely - front-end,back-end, database and performance. In my career so far I was able to secure the goodwill of my clients almost always due to my positive body language, building trust and going above and beyond as and when required.",
+        "yoe":"6+",
+        "projCount":"5+",
+        "delivery":"10+"
+    },
+    "projects":{
+        "proj1":{
+            "name":"OCR based image to text solution with AI validator inclusion",
+            "author":"Anuplab Chatterjee",
+            "date": "August,2025",
+            "tags":"AI,OCR,OpenCV",
+            "desc":"In this project solution, we have focused on working with OCR and image processing capabilities to determine text from an image. It was leveraged as an automation utility for playwright based automation solution. AI validator was also used to determine text content of smaller images and effortless validation of certain areas in UI which are not inspectable via DOM tools."
+        },
+        "proj2":{
+            "name":"Azure Devops QA delivery dashboard",
+            "author":"Anuplab Chatterjee",
+            "date": "June,2024",
+            "tags":"Power-BI,Azure Devops,Rest-API",
+            "desc": "A dotnet solution was designed which ingested all the rest services from Azure-Devops to provide the QA leads with a single power-bi dashboard containing details about every project in their respective ADO spaces."
+        }
     }
     
 }
