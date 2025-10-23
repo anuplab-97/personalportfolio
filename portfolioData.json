@@ -8,6 +8,70 @@
         "linkedIn":"https://www.linkedin.com/in/anuplabchatterjee/",
         "x_handle":"https://x.com/Anuplab097",
         "github":"https://github.com/anuplab-97"
+    },
+    "about":
+    {
+        "intro":"QA automation engineer or SDET always focusing on problem solving. Never limited myself with my own domain knowledge but rather always believed on learn, un-learn and re-learn principles. I have always believed on building team confidence and address situations promptly from my end with accountability. I have tested the applications from every possible angle namely - front-end,back-end, database and performance. In my career so far I was able to secure the goodwill of my clients almost always due to my positive body language, building trust and going above and beyond as and when required.",
+        "yoe":"6+",
+        "projCount":"5+",
+        "delivery":"10+"
+    },
+    "projects":{
+        "proj1":{
+            "name":"OCR based image to text solution with AI validator inclusion",
+            "author":"Anuplab Chatterjee",
+            "date": "August,2025",
+            "tags":"AI,OCR,OpenCV",
+            "desc":"In this project solution, we have focused on working with OCR and image processing capabilities to determine text from an image. It was leveraged as an automation utility for playwright based automation solution. AI validator was also used to determine text content of smaller images and effortless validation of certain areas in UI which are not inspectable via DOM tools.",
+            "github":"https://github.com/anuplab-97/SmartAutomationUtilities"
+        },
+        "proj2":{
+            "name":"Azure Devops QA delivery dashboard",
+            "author":"Anuplab Chatterjee",
+            "date": "June,2024",
+            "tags":"Power-BI,Azure Devops,Rest-API",
+            "desc": "A dotnet solution was designed which ingested all the rest services from Azure-Devops to provide the QA leads with a single power-bi dashboard containing details about every project in their respective ADO spaces."
+        },
+        "proj3":{
+            "name":"Playwright agentic framework reusable",
+            "author":"Anuplab Chatterjee",
+            "date": "In-progress",
+            "tags":"Playwright, Open-AI",
+            "desc": "A nodejs based solution designed which should be focusing on the agentic capabilities of playwright latest version. Further refining the concept to create a custom user case based resuable solution"
+        },
+        "proj4":{
+            "name":"Playwright accessibility validator",
+            "author":"Anuplab Chatterjee",
+            "date": "In-progress",
+            "tags":"Playwright",
+            "desc": "A nodejs based solution designed which should be focusing on the accessibility and network listening capabilities of playwright."
+        }
+    },
+    "achievements":{
+        "s1":{
+            "title":"Budding performer",
+            "desc":"Achieved steller performance reward for leading QA delivery by ensuring seemless integration of microservices",
+            "year":"2021",
+            "organization":"Cognizant"
+        },
+        "s2":{
+            "title":"Delivery Hero",
+            "desc":"Rewarded with STAR&R above & beyond award for delivering multiple modules within the core-regression area within a short period of time",
+            "year":"2022",
+            "organization":"PwC"
+        },
+        "s3":{
+            "title":"Collaboration champ",
+            "desc":"Rewarded with client appreciation STAR&R award for collaborating with existing team during admist time-sensitive feature release cycles",
+            "year":"2023",
+            "organization":"PwC"
+        },
+        "s4":{
+            "title":"Team 360",
+            "desc":"Rewarded with STAR&R above & beyond award for delivering on-time with minimal delays and better offshore collaboration by building new capabilities and mentorship support",
+            "year":"2025",
+            "organization":"PwC"
+        }
     }
     
 }
