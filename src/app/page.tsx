@@ -1,3 +1,4 @@
+"use client";
 import data from "../../portfolioData.json";
 
 export default function Home() {
@@ -33,7 +34,7 @@ export default function Home() {
               </ul>
             </div>
           </div>
-          <div className="lg:flex hidden items-center space-x-3 py-3 px-6 bg-indigo-600 text-white rounded-lg  transition-all duration-400 transform hover:scale-105 cursor-pointer hover:shadow-lg">
+          {/* <div className="lg:flex hidden items-center space-x-3 py-3 px-6 bg-indigo-600 text-white rounded-lg  transition-all duration-400 transform hover:scale-105 cursor-pointer hover:shadow-lg">
             <button>Book 1:1 Consultation</button>
             <span>
               <svg
@@ -51,7 +52,7 @@ export default function Home() {
                 />
               </svg>
             </span>
-          </div>
+          </div> */}
         </nav>
         {/* End Navigation Bar */}
 
@@ -67,7 +68,19 @@ export default function Home() {
                 {data.personal.bio}
               </p>
               <div className="flex mt-10 w-40 items-center space-x-3 py-3 px-6 bg-indigo-600 text-white rounded-lg  transition-all duration-400 transform hover:scale-105 cursor-pointer hover:shadow-lg">
-                <button className="text-lg text-md ">Resume</button>
+                <button
+                  className="text-lg text-md"
+                  onClick={() => {
+                    const link = document.createElement("a");
+                    link.href = "/resume_anuplab_chatterjee.pdf"; // Path relative to public folder
+                    link.download = "resume_anuplab_chatterjee.pdf"; // Suggested name for download
+                    document.body.appendChild(link);
+                    link.click();
+                    document.body.removeChild(link);
+                  }}
+                >
+                  Resume
+                </button>
                 <span>
                   <svg
                     xmlns="http://www.w3.org/2000/svg"
@@ -294,7 +307,7 @@ export default function Home() {
       {/*Achievement Timelines */}
       <section className="container px-10 flex flex-col justify-center bg-slate-200 overflow-hidden">
         <h1 className="font-bold text-2xl">Achievements</h1>
-        <hr className="my-2"/>
+        <hr className="my-2" />
         <div className="w-full max-w-6xl mx-auto px-4 md:px-6 py-15">
           <div className="flex flex-col justify-center divide-y divide-slate-200 [&>*]:py-16">
             <div className="w-full max-w-3xl mx-auto">
@@ -379,6 +392,8 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      {/*Footer section */}
     </div>
   );
 }
